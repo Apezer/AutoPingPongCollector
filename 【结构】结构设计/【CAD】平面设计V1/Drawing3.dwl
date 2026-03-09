@@ -1,0 +1,3 @@
+lenovo
+LAPTOP-OKS2ILNO 
+2025Äê4ÔÂ11ÈÕ  13:09:50
